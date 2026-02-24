@@ -37,6 +37,4 @@ Ao clicar em "Saiba Mais":
 - Git
 - Vercel (Deploy)
 
----
 
-## 📂 Estrutura do Projeto
