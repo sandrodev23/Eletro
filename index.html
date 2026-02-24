@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Eletro</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="/img/novo.png" alt="logo Site" width="100px" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li>
+            <a href="#produtos" onclick="scrollToSection(event)">Produtos</a>
+          </li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="secao_001">
+      <div class="elementos_secao_001">
+        <div class="textos">
+          <h1>Descubra o Futuro</h1>
+
+          <h1>com <strong>Nossos Produtos!</strong></h1>
+          <p>Tecnologia de ponta ao seu alcance.</p>
+          <button>Saiba Mais</button>
+        </div>
+        <div class="imagenCanto">
+          <img src="/img/relogio_smart.png" alt="relogio" />
+        </div>
+      </div>
+    </section>
+    <section class="secao_002">
+      <div class="elementos_secao_002">
+        <div class="altaPerfomace">
+          <h3>Alta Performance</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <p>Lorem ipsum dolor sit amet consectetur</p>
+        </div>
+        <div class="facilDeUsar">
+          <h3>Facíl de usar</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <p>Lorem ipsum dolor sit amet consectetur</p>
+        </div>
+        <div class="satisfacao">
+          <h3>Satisfação Garantida</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <p>Lorem ipsum dolor sit amet consectetur</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="carrossel-container" id="produtos">
+      <h1>Nossos Produtos</h1>
+      <div class="produto">
+        <img src="/img/alexa.png" alt="fone de ouvido" />
+        <h2>Alexa</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Alexa"
+          data-description="Echo show 5 (geração mais recente) | Smart display"
+          data-image="/img/alexa.png"
+          id="#btnSaberMais"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/fone.PNG" alt="fone de ouvido" />
+        <h2>Fone de Ouvido Bluetooth</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Fone de Ouvido Bluetooth"
+          data-description="Performance Sonora: Drivers de 12mm com resposta de frequência de 20 Hz a 20 kHz e tecnologia JBL Pure Bass para graves impactantes"
+          data-image="/img/fone.PNG"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/fone_01.png" alt="fone de ouvido" />
+        <h2>Fone de Ouvido Bluetooth</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Fone de ouvido Bluetooth"
+          data-description="Performance Sonora: Drivers de 12mm com resposta de frequência de 20 Hz a 20 kHz e tecnologia JBL Pure Bass para graves impactantes"
+          data-image="/img/fone_01.png"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/fone_bu_p.png" alt="fone de ouvido" />
+        <h2>Fone de Ouvido Bluetooth</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Fone de Ouvido Bluetooth"
+          data-description="Performance Sonora: Drivers de 12mm com resposta de frequência de 20 Hz a 20 kHz e tecnologia JBL Pure Bass para graves impactantes"
+          data-image="/img/fone_bu_p.png"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/Ipad.png" alt="fone de ouvido" />
+        <h2>Ipad</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Ipad"
+          data-description="O iPad de 11 polegadas está poderoso como nunca com o chip A16 super-rápido, tela Liquid Retina1, câmeras avançadas, conexão Wi-Fi 6 veloz e porta USB-C."
+          data-image="/img/Ipad.png"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/relogio-inteligente-digital.png" alt="fone de ouvido" />
+        <h2>Relógio Inteligente</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Relógio Inteligente"
+          data-description="Personalize o fundo do seu relógio como quiser com a sua foto, também com varias opções de fundo prontas com diversos temas e formatos. tudo pelo aplicativo do celular."
+          data-image="/img/relogio-inteligente-digital.png"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/relogioSmart.jpg" alt="fone de ouvido" />
+        <h2>Relógio SmartWatch</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais
+          data-name="Relógio SmartWatch"
+          data-description="Personalize o fundo do seu relógio como quiser com a sua foto, também com varias opções de fundo prontas com diversos temas e formatos. tudo pelo aplicativo do celular."
+          data-image="/img/relogioSmart.jpg"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/game_01.PNG" alt="fone de ouvido" />
+        <h2>Console PS5</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Console PS5"
+          data-description="O Sony Playstation 5 825GB Standard, modelo CFI-1214A01X, redefine a experiência gamer, oferecendo um universo de novas possibilidades que você nunca imaginou. "
+          data-image="/img/game_01.PNG"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/pc.png" alt="fone de ouvido" />
+        <h2>PC Desktop</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Pc Desktop"
+          data-description="Experimente um desempenho incomparável e velocidade excepcional com o Processador Intel Core."
+          data-image="/img/pc.png"
+        >
+          Saiba Mais
+        </button>
+      </div>
+      <div class="produto">
+        <img src="/img/realidade_virtual.jpg" alt="fone de ouvido" />
+        <h2>Óculos Realidade Virtual</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia quam
+          animi excepturi perferendis, reiciendis accusamus provident, illo
+          cupiditate quis, accusantium vitae possim
+        </p>
+        <button
+          class="openModal saberMais"
+          data-name="Óculos Realidade Virtual"
+          data-description="Quest 3 Lacrado! 512gb de memória interna! Lançamento."
+          data-image="/img/realidade_virtual.jpg"
+        >
+          Saiba Mais
+        </button>
+      </div>
+
+      <button class="nav-btn prev" onclick="prevSlide()">❮</button>
+      <button class="nav-btn next" onclick="nextSlide()">❯</button>
+    </div>
+    <div class="modal" id="produtoModal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <img id="modalImage" src="" />
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <button class="saberMais">Comprar</button>
+      </div>
+    </div>
+    <footer id="contato">
+      <div class="contato">
+        <h4>Contato: (99) 99999-9999</h4>
+        <h5>Email: contato@gmail.com</h5>
+      </div>
+      <div class="social">
+        <img src="/img/facebook (1).png" alt="facebook" />
+        <img src="/img/instagram (1).png" alt="instagram" />
+        <img src="/img/icons8-whatsapp-144.png" alt="linkedin" />
+      </div>
+      <p>Todos os direitos reservados 2026</p>
+    </footer>
+    <script src="/js/scripr.js"></script>
+  </body>
+</html>
