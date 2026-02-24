@@ -1,4 +1,4 @@
-# 🚀 Landing Page - EletroTech
+# 🚀 Landing Page - Eletro
 
 Projeto de uma Landing Page desenvolvida com HTML, CSS e JavaScript puro.
 
